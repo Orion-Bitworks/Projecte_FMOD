@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{210734e8-2dc1-4b42-a0d8-76cbc05ac453}">
+		<property name="name">
+			<value>Main Song Pitch</value>
+		</property>
+		<relationship name="folder">
+			<destination>{399e6859-cc3e-4f43-9303-21bb98540682}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{90971925-5cce-4738-b402-935ca7ed9a70}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{90971925-5cce-4738-b402-935ca7ed9a70}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{0b0fd3a8-d7b0-4d54-92ff-1f02d1902acc}">
+		<property name="name">
+			<value>Main Song Distortion</value>
+		</property>
+		<relationship name="folder">
+			<destination>{399e6859-cc3e-4f43-9303-21bb98540682}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{e88cb3ed-9e1d-40db-aa77-2387b6e1153b}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{e88cb3ed-9e1d-40db-aa77-2387b6e1153b}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
